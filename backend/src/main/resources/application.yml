@@ -1,0 +1,25 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: vastra-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://127.0.0.1:27017/vastra}
+      auto-index-creation: true
+
+app:
+  cors:
+    allowed-origins: ${CORS_ORIGIN:http://localhost:3000,https://vastra.attsoftech.in}
+  admin:
+    password: ${ADMIN_PASSWORD:}
+    jwt-secret: ${JWT_SECRET:}
+  seed:
+    enabled: ${APP_SEED_ENABLED:true}
+  commerce:
+    free-shipping-threshold-inr: 9999
+    standard-shipping-inr: 349
+    custom-blouse-surcharge-inr: 1499
+    fall-pico-surcharge-inr: 699
+    usd-exchange-rate: 84.0
