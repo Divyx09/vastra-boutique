@@ -43,7 +43,7 @@ function OrdersInner() {
   const idx = order ? STAGES.indexOf(order.status as (typeof STAGES)[number]) : -1;
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16 sm:px-8">
+    <div className="mx-auto max-w-3xl px-4 pb-16 pt-28 sm:px-8">
       <p className="font-mono text-[10px] tracking-[0.22em] uppercase text-[var(--zari)]">Atelier Progress</p>
       <h1 className="mt-2 font-display text-4xl font-medium">Track Order &amp; Tailoring</h1>
 

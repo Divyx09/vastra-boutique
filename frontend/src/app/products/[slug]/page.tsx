@@ -90,7 +90,7 @@ export default function ProductDetailPage() {
   ) as string[];
 
   return (
-    <div className="mx-auto max-w-[1440px] px-4 py-8 sm:px-8 lg:py-12">
+    <div className="mx-auto max-w-[1440px] px-4 pb-12 pt-24 sm:px-8 lg:pb-16 lg:pt-28">
       <Link href="/#catalog" className="inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.16em] uppercase text-[var(--ink-muted)] hover:text-[var(--ink)]">
         <ArrowLeft className="h-3.5 w-3.5" /> Back to Collections
       </Link>

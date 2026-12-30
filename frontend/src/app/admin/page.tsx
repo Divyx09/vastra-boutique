@@ -94,7 +94,7 @@ export default function AdminPage() {
 
   if (!token) {
     return (
-      <div className="mx-auto flex min-h-[70vh] max-w-md flex-col justify-center px-4 py-16">
+      <div className="mx-auto flex min-h-[75vh] max-w-md flex-col justify-center px-4 pb-16 pt-28">
         <div className="border border-[var(--border)] bg-white p-8">
           <p className="flex items-center gap-2 font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--zari)]">
             <Shield className="h-3.5 w-3.5" /> Protected Atelier
@@ -116,7 +116,7 @@ export default function AdminPage() {
   }
 
   return (
-    <div className="mx-auto max-w-[1440px] px-4 py-12 sm:px-8">
+    <div className="mx-auto max-w-[1440px] px-4 pb-16 pt-28 sm:px-8">
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border)] pb-6">
         <div>
           <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--zari)]">Masterji &amp; Boutique Ops</p>

@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #fcf9f4;
-  --surface: #f4efe6;
-  --surface-strong: #e9e0d1;
-  --ink: #1f1713;
-  --ink-muted: #6b5e54;
-  --border: #e3dacb;
+  --bg: #faf5ec;
+  --surface: #f2eadc;
+  --surface-strong: #e5d9c3;
+  --ink: #1f1411;
+  --ink-muted: #69594d;
+  --border: #dfd2be;
   --accent: #7a1f2b;
-  --zari: #b38b4d;
+  --zari: #c69f59;
+  --royal-dark: #1b0d10;
+  --emerald-dark: #13231d;
 }
 
 @theme inline {
@@ -20,6 +22,8 @@
   --color-border-hairline: var(--border);
   --color-accent: var(--accent);
   --color-zari: var(--zari);
+  --color-royal-dark: var(--royal-dark);
+  --color-emerald-dark: var(--emerald-dark);
   --font-display: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
@@ -38,11 +42,31 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Delicate handloom woven grain overlay */
+.silk-grain {
+  background-image: radial-gradient(rgba(198, 159, 89, 0.14) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+}
+
+/* Kinetic marquee */
+@keyframes zari-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-zari-marquee {
+  display: flex;
+  width: max-content;
+  animation: zari-marquee 32s linear infinite;
+}
+.animate-zari-marquee:hover {
+  animation-play-state: paused;
+}
+
 .drawer-scroll::-webkit-scrollbar {
   width: 5px;
 }
 .drawer-scroll::-webkit-scrollbar-thumb {
-  background: #d5c9b6;
+  background: #d2c3aa;
 }
 
 @keyframes slide-in-right {
@@ -62,7 +86,7 @@ body {
 }
 
 @keyframes modal-rise {
-  from { opacity: 0; transform: translateY(12px) scale(0.985); }
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 .animate-modal-rise {
